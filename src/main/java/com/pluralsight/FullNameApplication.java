@@ -6,7 +6,7 @@ public class FullNameApplication {
         Scanner input = new Scanner(System.in);
 
         System.out.print("Enter your first name: ");
-        String firstName = input.nextLine().strip();
+        String firstName = input.nextLine();
 
         System.out.print("Enter your middle name: ");
         String middleName = input.nextLine().strip();
@@ -18,18 +18,18 @@ public class FullNameApplication {
         String suffix = input.nextLine().strip();
 
 
-    // put the name together
+        // put the name together
         StringBuilder fullName = new StringBuilder();
 
         fullName.append(firstName);
 
-        if (!middleName.isBlank()){
+        if (!middleName.isBlank()) {
             fullName.append(" " + middleName);
         }
 
         fullName.append(" " + lastName);
 
-        if(!suffix.isBlank()){
+        if (!suffix.isBlank()) {
             fullName.append(", " + suffix);
         }
 
