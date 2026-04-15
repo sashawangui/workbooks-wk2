@@ -4,7 +4,6 @@ import java.time.format.DateTimeFormatter;
 import java.util.Scanner;
 
 
-
 public class TheaterReservations {
     public static String formatName(String fullName) {
         String[] individualNames = fullName.strip().split(" ");
@@ -32,7 +31,7 @@ public class TheaterReservations {
 
         System.out.println("How many tickets do you need? ");
         Integer ticketNum = input.nextInt();
-        String ticketString = "";
+        String ticketString = " ";
 
         if (ticketNum > 1){
             ticketString = " tickets";
