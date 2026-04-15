@@ -22,8 +22,8 @@ public class Cellphone {
         return serialNumber;
     }
 
-    public double setSerialNumber(){
-        return serialNumber;
+    public void setSerialNumber(double serialNumber){
+        this.serialNumber = serialNumber;
     }
 
     public String getModel() {
