@@ -17,7 +17,7 @@ public class Cellphone {
         this.phoneNumber = "";
         this.owner = "";
 }
-
+    //getters and setters per variable
     public double getSerialNumber() {
         return serialNumber;
     }
